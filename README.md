@@ -13,7 +13,7 @@ Paper portfolios. FCE and FDE: percent return since November 11, 2026. FIE: perc
 | Portfolio | Measured from | Latest close | Return | SPY, same period |
 |---|---|---|---|---|
 | Fox Cornerstone Equity (FCE) | Nov 10, 2026 close | Dec 31, 2026 | -2.20% | -3.54% |
-| Fox Defensive Equity (FDE) | Nov 10, 2026 close | Dec 30, 2026 | -3.27% | -2.71% |
+| Fox Defensive Equity (FDE) | Nov 10, 2026 close | Dec 31, 2026 | -3.90% | -3.54% |
 | Fox International Equity (FIE) | Dec 15, 2026 close | Dec 31, 2026 | +6.19% | +5.06% |
 
 **Fox Cornerstone Equity (FCE)** is a concentrated growth portfolio of high-conviction U.S. stocks plus a few defensive ETFs, built to compete against the S&P 500. It pairs leaders in fast-growing themes like technology with a core of high-quality companies, and shifts weight toward what is working. Risk is managed with strict position and sector limits and a disciplined drawdown process. I do not trade it on a fixed schedule; I only make changes when my risk and position triggers fire.
