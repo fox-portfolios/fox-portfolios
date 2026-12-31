@@ -12,7 +12,7 @@ timestamp_ct,ticker,side,shares,reason,source_id
 2026-11-11 (start),MRK,OPEN_SNAPSHOT,3.6499,"starting position, priced at the Nov 10 close",snapshot
 2026-11-12 (CT session),ABBV,SELL,1.8992,I sold FCE's AbbVie (ABBV) position (8.2%) to make room for companies I prefer at today's prices.,920f8d68bf7b
 2026-11-12 (CT session),KO,SELL,5.7935,I sold FCE's Coca-Cola (KO) position (8.3%) to make room for companies I prefer at today's prices.,6cdebc085d1a
-2026-11-12 (CT session),LLY,SELL,0.3746,I trimmed Eli Lilly (LLY) to 4.4% from 12.2% so no single stock dominates.,3f39f29edef7
+2026-11-12 (CT session),LLY,SELL,0.3746,I trimmed Eli Lilly (LLY) to 4.4% from 12.2% so no single holding dominates.,3f39f29edef7
 2026-11-12 (CT session),MA,SELL,0.8435,I sold FCE's Mastercard (MA) position (8.2%) to make room for companies I prefer at today's prices.,e1a2abfc8f71
 2026-11-12 (CT session),MRK,SELL,3.6499,I sold FCE's Merck (MRK) position (7.9%) to make room for companies I prefer at today's prices.,16a3c69019db
 2026-11-12 (CT session),MSFT,SELL,0.586,I trimmed Microsoft (MSFT) to 5.4% from 9.9% to spread FCE across more companies.,8c306cd17663
@@ -35,32 +35,32 @@ timestamp_ct,ticker,side,shares,reason,source_id
 2026-11-12 (CT session),PCTY,BUY,2.187,I bought Paylocity (PCTY) for FCE at 5.7% of the portfolio. It is in Information Technology. Its shares are +73% over six months. They trade at about 35x trailing earnings. Revenue was +11% in the latest quarter versus a year earlier.,1af282a32e2f
 2026-11-12 (CT session),RRC,BUY,7.5512,I bought Range Resources (RRC) for FCE at 5.7% of the portfolio. It is in Energy. Its shares are +26% over six months. They trade at about 14x trailing earnings. Revenue was +20% in the latest quarter versus a year earlier.,6fc6ca3be7b7
 2026-11-12 (CT session),BIL,SELL,7.554,Sold as part of my regular review.,dbb7f7a83ce4
-2026-11-18 (CT session),NBIX,SELL,1.5102,Paper trade: I sold this holding.,04e3e576d7e7
-2026-11-18 (CT session),CHWY,SELL,11.9043,Paper trade: I sold this holding.,202e5004ab9f
-2026-11-18 (CT session),RRC,SELL,7.5512,Paper trade: I sold this holding.,8748bd7cbee0
-2026-11-18 (CT session),PCTY,SELL,2.187,Paper trade: I sold this holding.,7fc486bbdc62
+2026-11-18 (CT session),NBIX,SELL,1.5102,I sold this holding.,04e3e576d7e7
+2026-11-18 (CT session),CHWY,SELL,11.9043,I sold this holding.,202e5004ab9f
+2026-11-18 (CT session),RRC,SELL,7.5512,I sold this holding.,8748bd7cbee0
+2026-11-18 (CT session),PCTY,SELL,2.187,I sold this holding.,7fc486bbdc62
 2026-11-18 (CT session),BIL,SELL,2.2445,Sold as part of my regular review.,b4892240c400
-2026-11-18 (CT session),EXEL,SELL,5.555,Paper trade: I sold this holding.,456a82222c0d
-2026-11-18 (CT session),EXPO,SELL,4.4948,Paper trade: I sold this holding.,0afb346f4190
+2026-11-18 (CT session),EXEL,SELL,5.555,I sold this holding.,456a82222c0d
+2026-11-18 (CT session),EXPO,SELL,4.4948,I sold this holding.,0afb346f4190
 2026-11-18 (CT session),NVDA,BUY,0.5818,Bought as part of my regular review.,4612a4de11f9
-2026-11-19 (CT session),PGR,BUY,0.1112,Paper trade: I bought this holding.,0de0afef08a8
-2026-11-19 (CT session),AMZN,BUY,0.0025,Paper trade: I bought this holding.,c0bed5bb9075
-2026-11-19 (CT session),META,BUY,0.0036,Paper trade: I bought this holding.,80fc4c4d3df0
-2026-11-19 (CT session),APH,BUY,0.1675,Paper trade: I bought this holding.,d455b0a93550
-2026-11-19 (CT session),CI,BUY,0.0684,Paper trade: I bought this holding.,a6455ca0f9d2
-2026-11-19 (CT session),V,BUY,0.0367,Paper trade: I bought this holding.,a5458f775711
-2026-11-19 (CT session),GOOGL,BUY,0.1338,Paper trade: I bought this holding.,103a7e3fa8cf
-2026-11-19 (CT session),MSFT,BUY,0.0096,Paper trade: I bought this holding.,5eb124542517
-2026-11-19 (CT session),NVDA,BUY,1.8081,Paper trade: I bought this holding.,2d5bbb2f0960
-2026-11-19 (CT session),AMD,BUY,0.0132,Paper trade: I bought this holding.,b8fc7eb4520b
-2026-11-19 (CT session),LDOS,BUY,0.0689,Paper trade: I bought this holding.,8032a6709628
-2026-11-19 (CT session),XOM,BUY,0.0919,Paper trade: I bought this holding.,92039df91b8e
-2026-11-19 (CT session),MU,BUY,0.4432,Paper trade: I bought this holding.,6ec21a4a368b
-2026-11-19 (CT session),AMAT,BUY,0.8563,Paper trade: I bought this holding.,08980f43582a
-2026-11-19 (CT session),CVX,BUY,1.4336,Paper trade: I bought this holding.,1e6bb7197b13
-2026-11-19 (CT session),C,BUY,2.5174,Paper trade: I bought this holding.,8ea069d37950
-2026-11-19 (CT session),NEM,BUY,2.8568,Paper trade: I bought this holding.,271bd40ef24d
-2026-11-19 (CT session),ABBV,BUY,1.0353,Paper trade: I bought this holding.,48ebb5343fb6
+2026-11-19 (CT session),PGR,BUY,0.1112,I bought this holding.,0de0afef08a8
+2026-11-19 (CT session),AMZN,BUY,0.0025,I bought this holding.,c0bed5bb9075
+2026-11-19 (CT session),META,BUY,0.0036,I bought this holding.,80fc4c4d3df0
+2026-11-19 (CT session),APH,BUY,0.1675,I bought this holding.,d455b0a93550
+2026-11-19 (CT session),CI,BUY,0.0684,I bought this holding.,a6455ca0f9d2
+2026-11-19 (CT session),V,BUY,0.0367,I bought this holding.,a5458f775711
+2026-11-19 (CT session),GOOGL,BUY,0.1338,I bought this holding.,103a7e3fa8cf
+2026-11-19 (CT session),MSFT,BUY,0.0096,I bought this holding.,5eb124542517
+2026-11-19 (CT session),NVDA,BUY,1.8081,I bought this holding.,2d5bbb2f0960
+2026-11-19 (CT session),AMD,BUY,0.0132,I bought this holding.,b8fc7eb4520b
+2026-11-19 (CT session),LDOS,BUY,0.0689,I bought this holding.,8032a6709628
+2026-11-19 (CT session),XOM,BUY,0.0919,I bought this holding.,92039df91b8e
+2026-11-19 (CT session),MU,BUY,0.4432,I bought this holding.,6ec21a4a368b
+2026-11-19 (CT session),AMAT,BUY,0.8563,I bought this holding.,08980f43582a
+2026-11-19 (CT session),CVX,BUY,1.4336,I bought this holding.,1e6bb7197b13
+2026-11-19 (CT session),C,BUY,2.5174,I bought this holding.,8ea069d37950
+2026-11-19 (CT session),NEM,BUY,2.8568,I bought this holding.,271bd40ef24d
+2026-11-19 (CT session),ABBV,BUY,1.0353,I bought this holding.,48ebb5343fb6
 2026-11-19 (CT session),ADMA,SELL,1.6669,Sold as part of my regular review.,8fc894ff46af
 2026-11-19 (CT session),LLY,SELL,0.0291,Sold as part of my regular review.,a085a5215bd3
 2026-11-25 (CT session),ABBV,SELL,0.3898,I trimmed AbbVie (ABBV). Trimmed to make room for names I like more. I still hold some.,45d1262d0e69
@@ -190,28 +190,28 @@ timestamp_ct,ticker,side,shares,reason,source_id
 2026-12-10 (CT session),TMUS,SELL,0.0036,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",bcad017bf551
 2026-12-10 (CT session),TSM,BUY,0.0806,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",62dbde2bd769
 2026-12-10 (CT session),VST,SELL,0.1528,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",207f5c1e2da8
-2026-12-11 (CT session),AMZN,SELL,0.3150,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",f6f6f550348b
-2026-12-11 (CT session),ANT,SELL,0.0012,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",9c1fbdfa0eb3
-2026-12-11 (CT session),AVGO,BUY,0.0541,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",657fac822b05
-2026-12-11 (CT session),GOOGL,SELL,0.0010,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",4e1f4dd2fed9
-2026-12-11 (CT session),HWM,BUY,1.5771,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",d49ea6a3cde7
-2026-12-11 (CT session),LLY,BUY,0.0396,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",0c75c115fa52
-2026-12-11 (CT session),META,SELL,0.0786,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",74e40a97dfb2
-2026-12-11 (CT session),MSFT,BUY,0.3332,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",260c95468836
-2026-12-11 (CT session),MU,SELL,0.0004,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",999c2f0224c1
-2026-12-11 (CT session),NBIX,SELL,1.9229,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",8c117b978d31
-2026-12-11 (CT session),NU,SELL,25.5101,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",aa075787027c
-2026-12-11 (CT session),NVDA,BUY,0.2980,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",322c4400d36b
-2026-12-11 (CT session),PLTR,BUY,2.0595,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",79857b62fbf7
-2026-12-11 (CT session),SCHD,BUY,18.1733,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",ce56a637d513
-2026-12-11 (CT session),SCHW,SELL,3.4132,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",fcde25fe0257
-2026-12-11 (CT session),SE,SELL,4.5697,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",365bfdb371b5
-2026-12-11 (CT session),TMUS,SELL,1.9386,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",431cfbc51e74
-2026-12-11 (CT session),TSM,SELL,1.4387,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",0f8f91f0a61d
-2026-12-11 (CT session),V,BUY,0.9336,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",68ab0847acba
-2026-12-11 (CT session),VST,SELL,3.3448,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",5c24d4fa4c24
-2026-12-11 (CT session),XLU,BUY,5.6790,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",31d753897b45
-2026-12-11 (CT session),XLV,BUY,2.0516,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",0e87907d5b63
+2026-12-11 (CT session),AMZN,SELL,0.3150,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",f6f6f550348b
+2026-12-11 (CT session),ANT,SELL,0.0012,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",9c1fbdfa0eb3
+2026-12-11 (CT session),AVGO,BUY,0.0541,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",657fac822b05
+2026-12-11 (CT session),GOOGL,SELL,0.0010,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",4e1f4dd2fed9
+2026-12-11 (CT session),HWM,BUY,1.5771,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",d49ea6a3cde7
+2026-12-11 (CT session),LLY,BUY,0.0396,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",0c75c115fa52
+2026-12-11 (CT session),META,SELL,0.0786,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",74e40a97dfb2
+2026-12-11 (CT session),MSFT,BUY,0.3332,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",260c95468836
+2026-12-11 (CT session),MU,SELL,0.0004,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",999c2f0224c1
+2026-12-11 (CT session),NBIX,SELL,1.9229,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",8c117b978d31
+2026-12-11 (CT session),NU,SELL,25.5101,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",aa075787027c
+2026-12-11 (CT session),NVDA,BUY,0.2980,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",322c4400d36b
+2026-12-11 (CT session),PLTR,BUY,2.0595,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",79857b62fbf7
+2026-12-11 (CT session),SCHD,BUY,18.1733,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",ce56a637d513
+2026-12-11 (CT session),SCHW,SELL,3.4132,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",fcde25fe0257
+2026-12-11 (CT session),SE,SELL,4.5697,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",365bfdb371b5
+2026-12-11 (CT session),TMUS,SELL,1.9386,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",431cfbc51e74
+2026-12-11 (CT session),TSM,SELL,1.4387,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",0f8f91f0a61d
+2026-12-11 (CT session),V,BUY,0.9336,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",68ab0847acba
+2026-12-11 (CT session),VST,SELL,3.3448,"Dec 11 rebalance: I'm exiting or trimming this position as I shift FCE to my highest-conviction growth names plus defensive ETFs, instead of holding weaker holdings just to stay diversified.",5c24d4fa4c24
+2026-12-11 (CT session),XLU,BUY,5.6790,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",31d753897b45
+2026-12-11 (CT session),XLV,BUY,2.0516,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker holdings.",0e87907d5b63
 2026-12-15 (CT session),AMZN,SELL,0.0034,Sold as part of my regular review.,7b4ddf1fead3
 2026-12-15 (CT session),ANT,BUY,0.0312,Bought as part of my regular review.,0d44797565d5
 2026-12-15 (CT session),AVGO,BUY,0.0102,Bought as part of my regular review.,af1aaa3ccb0a

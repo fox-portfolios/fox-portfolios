@@ -14,3 +14,9 @@ timestamp_ct,ticker,side,shares,reason,source_id
 2026-12-16 (start),GLBE,OPEN_SNAPSHOT,17.027102,"starting position, priced at the Dec 15, 2026 close",snapshot
 2026-12-16 (start),SGHC,OPEN_SNAPSHOT,56.645280,"starting position, priced at the Dec 15, 2026 close",snapshot
 2026-12-16 (start),IBN,OPEN_SNAPSHOT,16.621622,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-31 (CT session),FRO,SELL,15.498066,"December 31, 2026 rebalance: exited FRO, DHT and SGHC and replaced them with GRMN, SAP and WSE.",eb33605616f5
+2026-12-31 (CT session),DHT,SELL,32.838114,"December 31, 2026 rebalance: exited FRO, DHT and SGHC and replaced them with GRMN, SAP and WSE.",7b93cd25f0bd
+2026-12-31 (CT session),SGHC,SELL,56.645280,"December 31, 2026 rebalance: exited FRO, DHT and SGHC and replaced them with GRMN, SAP and WSE.",9bb211f02bc9
+2026-12-31 (CT session),GRMN,BUY,2.826584,"December 31, 2026 rebalance: added GRMN, SAP and WSE to replace FRO, DHT and SGHC.",9763c7cb618a
+2026-12-31 (CT session),SAP,BUY,3.776857,"December 31, 2026 rebalance: added GRMN, SAP and WSE to replace FRO, DHT and SGHC.",cce12f268139
+2026-12-31 (CT session),WSE,BUY,64.082679,"December 31, 2026 rebalance: added GRMN, SAP and WSE to replace FRO, DHT and SGHC.",8fd948602c78
